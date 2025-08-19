@@ -1,50 +1,115 @@
-# Welcome to your Expo app 👋
+# Binance Futures Calculator
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native app that integrates the Binance Futures Calculator for BTC/USDT trading with custom Binance branding.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **Single Screen App**: Direct access to Binance Futures Calculator
+- **WebView Integration**: Seamless calculator experience
+- **Loading States**: Professional loading indicators
+- **Error Handling**: Graceful error messages for network issues
 
-   ```bash
-   npm install
-   ```
+## Calculator Feature
 
-2. Start the app
+The app provides direct access to the Binance Futures Calculator at:
+`https://www.binance.com/en/futures/btcusdt/calculator`
 
-   ```bash
-   npx expo start
-   ```
+### Features:
+- Full WebView integration with the official Binance calculator
+- Loading states with custom UI
+- Error handling for network issues
+- Responsive design that works on all screen sizes
+- Support for back/forward navigation gestures
 
-In the output, you'll find options to open the app in a
+## Getting Started
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Prerequisites
+- Node.js (v18 or higher)
+- Expo CLI
+- iOS Simulator (for iOS development)
+- Android Studio (for Android development)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Installation
 
-## Get a fresh project
-
-When you're ready, run:
-
+1. Clone the repository:
 ```bash
-npm run reset-project
+git clone <repository-url>
+cd FutureCalculator
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. Install dependencies:
+```bash
+npm install
+```
 
-## Learn more
+3. Start the development server:
+```bash
+npm start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Run on your preferred platform:
+- Press `i` for iOS simulator
+- Press `a` for Android emulator
+- Press `w` for web browser
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+The app will open directly to the Binance Futures Calculator.
 
-## Join the community
+## Project Structure
 
-Join our community of developers creating universal apps.
+```
+Binance-Futures-Calculator/
+├── app/
+│   ├── index.tsx              # Main app screen with WebView
+│   └── _layout.tsx            # Root layout
+├── components/                # Reusable components
+├── constants/                 # App constants
+├── hooks/                     # Custom hooks
+└── assets/                    # Images and fonts
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Technologies Used
+
+- React Native
+- Expo Router
+- React Native WebView
+- TypeScript
+
+## Permissions
+
+The app requires internet access to load the Binance calculator. The necessary permissions are configured in `app.json`.
+
+## Development
+
+### Adding New Features
+1. Create new components in the `components/` directory
+2. Add new screens in the `app/` directory
+3. Update the navigation in `app/_layout.tsx`
+
+### Styling
+The app uses a consistent theming system with light and dark mode support. Colors are defined in `constants/Colors.ts`.
+
+## Troubleshooting
+
+### WebView Issues
+- Ensure you have a stable internet connection
+- The calculator may take a few seconds to load initially
+- If the calculator doesn't load, try refreshing the app
+
+### Build Issues
+- Clear the cache: `npx expo start --clear`
+- Reset the project: `npm run reset-project`
+
+## License
+
+This project is for educational purposes. Please ensure compliance with Binance's terms of service when using their calculator.
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
+
+## Support
+
+For issues and questions, please open an issue in the repository.

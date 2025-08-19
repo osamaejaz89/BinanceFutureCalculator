@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "FutureCalculator",
+    "name": "Binance Future Calculator",
     "slug": "FutureCalculator",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/binance-calculator-app-icon.png",
     "scheme": "futurecalculator",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -13,30 +13,41 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/images/binance-calculator-app-icon.png",
+        "backgroundColor": "#F0B90B"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.INTERNET"
+      ],
+      "package": "com.hewfoundation.FutureCalculator"
     },
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/binance-calculator-app-icon.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./assets/images/binance-splash.png",
+          "imageWidth": 400,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#F0B90B"
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "348eb277-d711-438e-8ce1-507b72c00600"
+      }
     }
   }
 }
